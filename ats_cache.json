@@ -1,19 +1,19 @@
 {
  "bioMérieux": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "BNP Paribas": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Société Générale": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Mistral AI": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Doctolib": {
   "ats": "ashby",
@@ -33,19 +33,19 @@
  },
  "Criteo": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Siemens Healthineers": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Allianz": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "SAP": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "DeepL": {
   "ats": "ashby",
@@ -69,19 +69,19 @@
  },
  "Roche": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Straumann": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "UBS": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Julius Baer": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Sensirion": {
   "ats": null,
@@ -93,7 +93,7 @@
  },
  "Boston Scientific": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Stripe": {
   "ats": "greenhouse",
@@ -105,15 +105,15 @@
  },
  "BGL BNP Paribas": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Clearstream": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "European Investment Bank": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "SES": {
   "ats": "greenhouse",
@@ -121,7 +121,7 @@
  },
  "PayPal": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Datadog": {
   "ats": "greenhouse",
@@ -129,7 +129,7 @@
  },
  "HubSpot": {
   "ats": null,
-  "checked": "2026-12-16"
+  "checked": "2026-12-23"
  },
  "Algolia": {
   "ats": "greenhouse",
